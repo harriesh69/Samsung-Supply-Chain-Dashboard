@@ -126,25 +126,7 @@ It provides a complete view of the supply chain including **Sales, Production, P
 * Discount strategy significantly affects profit margins
 * Shipment delays mainly caused by logistics inefficiencies
 
-## 📈 Future Improvements
 
-* Add forecasting using Machine Learning
-* Real-time data integration
-* Advanced drill-through analytics
-* KPI alert system
-
-## 🙌 Author
-
-**Malay Bhunia**
-📊 Aspiring Data Analyst | Power BI Developer
-
-* 🔗 LinkedIn: https://www.linkedin.com/in/malay-bhunia-14ab712a6/
-* 🌐 Portfolio: https://malaybhunia-ds.netlify.app/
-* 💻 GitHub: https://github.com/MalayBhunia
-
-## ⭐ Support
-
-If you like this project:
 
 * ⭐ Give it a star on GitHub
 * 🔗 Share it on LinkedIn
